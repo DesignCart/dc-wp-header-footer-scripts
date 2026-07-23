@@ -137,4 +137,5 @@
 <p>One plugin.<br/> One responsibility.<br/> Zero magic.<br/> Full control.</p>
 </blockquote>
 
-Plugin page <a href="https://www.designcart.pl/laboratorium/285-plugin-dla-wordpress-pozwalajacy-na-dodawanie-skryptow-do-header-i-footer-strony-internetowej-dc-wp-header-footer-scripts.html">Plugin dla Wordpress pozwalający na dodawanie skryptów do header i footer strony internetowej - DC WP Header&Footer Scripts</a>
+Plugin page <a href="https://www.designcart.pl/laboratorium/285-plugin-dla-wordpress-pozwalajacy-na-dodawanie-skryptow-do-header-i-footer-strony-internetowej-dc-wp-header-footer-scripts.html">Plugin dla Wordpress pozwalający na dodawanie skryptów do header i footer strony internetowej - DC WP Header&Footer Scripts</a><br/>
+<p>👨‍💻 author: <a href="https://www.designcart.pl/pawel-nosko.html">Paweł Nosko</a></p>
